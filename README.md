@@ -1,16 +1,32 @@
-## Hi there 👋
+# Morning, I'm ChristianBrownQH83 ⌨️
 
-<!--
-**ChristianBrownQH83/ChristianBrownQH83** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer · Swift
 
-Here are some ideas to get you started:
+> Hi everyone! Self-taught developer · robotics · C++ & Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I'm into
+
+- databases
+- performance
+
+### Quick intro
+
+- 📍 Based in Nice
+- 🌱 Learning Latvian and Romanian
+- 💬 Ask me about Python
+
+### Things I build with
+
+- Perl
+- JavaScript & React
+- Swift
+- Bash
+- Python & Django
+- TypeScript & React
+- Go & PostgreSQL
+
+### What I'm up to
+
+- 🧪 Exploring open source
+- 📍 Around Nice
+- 📚 Learning Julia and TypeScript
